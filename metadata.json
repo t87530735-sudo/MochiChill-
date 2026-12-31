@@ -1,0 +1,6 @@
+{
+  "name": "MochiChill - Góc Thư Giãn Đa Trò Chơi",
+  "description": "Ứng dụng thư giãn bỏ túi với 13 trò chơi ASMR giải tỏa căng thẳng, hiệu ứng hạt lấp lánh, skin lễ hội và Dev AI cập nhật mỗi ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

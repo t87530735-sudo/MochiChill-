@@ -1,0 +1,68 @@
+{
+  "type": "AdaptiveCard",
+  "$schema": "http://adaptivecards.io/schemas/adaptive-card.json",
+  "version": "1.5",
+  "body": [
+    {
+      "type": "ColumnSet",
+      "columns": [
+        {
+          "type": "Column",
+          "width": "stretch",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "MOCHICHILL · STREAK LIVE",
+              "size": "Small",
+              "weight": "Bolder",
+              "color": "Warning"
+            },
+            {
+              "type": "TextBlock",
+              "text": "${streakLabel}",
+              "size": "ExtraLarge",
+              "weight": "Bolder",
+              "spacing": "None"
+            }
+          ]
+        },
+        {
+          "type": "Column",
+          "width": "auto",
+          "verticalContentAlignment": "Center",
+          "items": [
+            {
+              "type": "TextBlock",
+              "text": "${rankLabel}",
+              "size": "Small",
+              "weight": "Bolder",
+              "horizontalAlignment": "Right"
+            },
+            {
+              "type": "TextBlock",
+              "text": "${statusLabel}",
+              "size": "Small",
+              "color": "Good",
+              "spacing": "None",
+              "horizontalAlignment": "Right"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "TextBlock",
+      "text": "${summaryLine}",
+      "size": "Small",
+      "wrap": true,
+      "spacing": "Small"
+    }
+  ],
+  "actions": [
+    {
+      "type": "Action.OpenUrl",
+      "title": "Điểm danh ngay",
+      "url": "${actionUrl}"
+    }
+  ]
+}

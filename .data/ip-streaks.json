@@ -1,0 +1,40 @@
+{
+  "records": {
+    "127.0.0.1": {
+      "ipKey": "127.0.0.1",
+      "maskedIp": "127.0.xxx.1",
+      "nickname": "TestHost",
+      "streakDays": 0,
+      "totalDays": 0,
+      "lastCheckInDate": null,
+      "historyDates": [],
+      "competitionScore": 0,
+      "activePrizeBgId": null,
+      "updatedAt": "2026-12-25T14:40:33.519Z"
+    },
+    "2405:4802:919e:8a20:4a19:cc0d:10ab:66e2": {
+      "ipKey": "2405:4802:919e:8a20:4a19:cc0d:10ab:66e2",
+      "maskedIp": "2405:4802:xxx:66e2",
+      "nickname": "Bạn Chill #9512",
+      "streakDays": 0,
+      "totalDays": 0,
+      "lastCheckInDate": null,
+      "historyDates": [],
+      "competitionScore": 0,
+      "activePrizeBgId": null,
+      "updatedAt": "2026-12-20T13:55:19.212Z"
+    },
+    "2405:4802:9010:2f40:f1c7:6e9:98d9:d473": {
+      "ipKey": "2405:4802:9010:2f40:f1c7:6e9:98d9:d473",
+      "maskedIp": "2405:4802:xxx:d473",
+      "nickname": "Bạn Chill #B02B",
+      "streakDays": 0,
+      "totalDays": 0,
+      "lastCheckInDate": null,
+      "historyDates": [],
+      "competitionScore": 35,
+      "activePrizeBgId": null,
+      "updatedAt": "2026-12-21T08:16:35.593Z"
+    }
+  }
+}
